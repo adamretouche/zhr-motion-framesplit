@@ -1,0 +1,17 @@
+{
+  "name": "zhr-motion-framesplit",
+  "displayName": "ZHR Motion-FrameSplit PlugIn",
+  "description": "بلاجن تقسيم وتأطير الشاشة السينمائي للموشن جرافيك والريلز عالية الاحتفاظ (High-Retention). يدير تقنيات تقسيم الشاشة الخمس (50/50، ثلث وثلثين، PiP، بينتو، مائل) وديناميكيات الكاميرا الست (Punch In، Zoom Out، Whip Pan، Freeze Frame، Center Framing، Match Cut) مع دعم الأيقونات الملونة ثلاثية الأبعاد، الصور الواقعية المفرغة، والعمق البصري 2.5D Parallax متكاملاً مع سكلات Vox وEditorial وReels.",
+  "version": "1.0.0",
+  "author": "ZHR",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/adamretouche/zhr-motion-framesplit",
+  "suggestedPrompts": [
+    "طبق تقسيم البينتو (Bento Grid) لعرض ميزات هذا المنتج مع أيقونات ملونة 3D",
+    "اعمل زوم مفاجئ (Punch In) في هذه اللحظة لكسر الرتابة",
+    "قسّم الشاشة 50/50 لمقارنة الميزتين مع تأثير Parallax للعمق",
+    "سوّ انتقال مسح سريع (Whip Pan) بين المشهدين مع صوت Swish",
+    "جمّد الإطار (Freeze Frame) مع بطاقة توضيحية للنص وظل صلب كرتوني",
+    "افحص جاهزية وتواجد سكلات الموشن المرتبطة بالبلاجن"
+  ]
+}
