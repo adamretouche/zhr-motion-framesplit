@@ -11,10 +11,9 @@
 وفق التوجيه الإلزامي المعتمد:
 - **الفحص المسبق الإلزامي:** قبل الشروع في أي مهمة موشن أو استدعاء لأي تقسيم، يجب على الوكيل التحقق من تواجد السكلات الأساسية والملفات المرتبطة بها وعدم حذفها أو تغيير مساراتها:
   1. `ZHR ikhtiardhaki VOX`: للتأثيرات الورقية، الكولاج، والبارالاكس (`/Users/zhr/.gemini/config/skills/ZHR ikhtiardhaki VOX`).
-  2. `Purple-Editorial-Collage-Motion`: للأصول والمجسمات ثلاثية الأبعاد وانتقالات العدسة (`/Users/zhr/.gemini/config/skills/Purple-Editorial-Collage-Motion`).
-  3. `Notebook-PageFlip-Cartoon-Motion`: لإطارات الستيكر الأبيض (Die-Cut) والظلال الصلبة (`/Users/zhr/.gemini/config/skills/Notebook-PageFlip-Cartoon-Motion`).
-  4. `ZHR MASTER PROMPT SKILL 03 - Kinetic Reel & Collage`: لطبقات النصوص خلف الشخص وأصوات الـ SFX (`/Users/zhr/.gemini/config/skills/ZHR MASTER PROMPT SKILL 03 - Kinetic Reel & Collage`).
-  5. `Pixlar-Arabic Motion-Reels` و `Sudadom-Arabic Motion-Graphics`: لمحرّكات الكينتك تايبوجرافي و Remotion.
+  2. `Notebook-PageFlip-Cartoon-Motion`: لإطارات الستيكر الأبيض (Die-Cut) والظلال الصلبة (`/Users/zhr/.gemini/config/skills/Notebook-PageFlip-Cartoon-Motion`).
+  3. `ZHR MASTER PROMPT SKILL 03 - Kinetic Reel & Collage`: لطبقات النصوص خلف الشخص وأصوات الـ SFX (`/Users/zhr/.gemini/config/skills/ZHR MASTER PROMPT SKILL 03 - Kinetic Reel & Collage`).
+  4. `Pixlar-Arabic Motion-Reels` و `Sudadom-Arabic Motion-Graphics`: لمحرّكات الكينتك تايبوجرافي و Remotion.
 - **في حال غياب أي سكل:** ينبه الوكيل المستخدم فوراً ويستخدم البديل البرمجي الداخلي الموجود في مجلد `templates/` بدون توقف المشروع.
 
 ---
